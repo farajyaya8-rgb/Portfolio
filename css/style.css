@@ -150,16 +150,26 @@ h1, h2, h3, .logo {
 
 .hero {
     min-height: 100vh;
-    display: flex;
+    display: grid;
+    grid-template-columns: minmax(0, 650px) minmax(280px, 340px);
+    grid-template-rows: auto auto;
     align-items: center;
     justify-content: space-between;
     padding: 150px 10% 100px;
-    gap: 50px;
+    column-gap: 50px;
 }
 
 .hero-content {
     max-width: 650px;
+    grid-column: 1;
+    grid-row: 1;
     animation: fadeIn 0.7s ease both;
+}
+
+.hero-actions {
+    grid-column: 1;
+    grid-row: 2;
+    max-width: 650px;
 }
 
 .intro,
@@ -251,6 +261,9 @@ h1, h2, h3, .logo {
 .profile-container {
     width: 340px;
     height: 340px;
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    justify-self: end;
     position: relative;
     flex-shrink: 0;
     display: flex;
@@ -1866,8 +1879,10 @@ footer {
     }
 
     .hero {
+        grid-template-columns: minmax(0, 1fr) minmax(280px, 340px);
         padding-left: 7%;
         padding-right: 7%;
+        column-gap: 24px;
     }
 
     .project-item {
@@ -2001,6 +2016,7 @@ footer {
     }
 
     .hero {
+        display: flex;
         flex-direction: column;
         text-align: center;
         min-height: auto;
@@ -2008,11 +2024,20 @@ footer {
         padding: 32px 7% 60px;
     }
 
+    .hero-content {
+        order: 0;
+    }
+
     .profile-container {
-        order: -1;
+        order: 1;
         width: 240px;
         height: 240px;
         margin: 0 auto;
+    }
+
+    .hero-actions {
+        order: 2;
+        width: 100%;
     }
 
     .profile-photo {
