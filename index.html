@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Yaya Faraj | Développeur en formation</title>
+
+    <!-- Initialisation du thème avant le chargement du CSS -->
+    <script>
+        (function () {
+            try {
+                const savedTheme = localStorage.getItem("portfolio-theme");
+
+                const prefersDark = window.matchMedia &&
+                    window.matchMedia("(prefers-color-scheme: dark)").matches;
+
+                document.documentElement.setAttribute(
+                    "data-theme",
+                    savedTheme === "light" || savedTheme === "dark"
+                        ? savedTheme
+                        : (prefersDark ? "dark" : "light")
+                );
+            } catch (error) {
+                document.documentElement.setAttribute("data-theme", "light");
+            }
+        })();
+    </script>
+
+    <!-- Fichier CSS principal -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Polices du portfolio -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Barre de navigation -->
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            Yaya <span>Faraj.</span>
+        </a>
+
+        <nav class="navbar">
+            <a href="index.html" class="active">Accueil</a>
+            <a href="apropos.html">À propos</a>
+            <a href="competences.html">Compétences</a>
+            <a href="projets.html">Projets</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <!-- Bouton de changement de thème -->
+        <button
+            class="theme-toggle"
+            type="button"
+            aria-label="Activer le mode sombre"
+            aria-pressed="false"
+            title="Activer le mode sombre"
+        >
+            ☾
+        </button>
+
+        <a href="contact.html" class="nav-button">
+            Me contacter
+        </a>
+
+    </header>
+
+    <!-- Présentation principale -->
+    <main class="hero">
+
+        <!-- Texte de présentation animé au défilement -->
+        <div class="hero-content reveal">
+
+            <p class="intro">BONJOUR, MOI C'EST YAYA</p>
+
+            <h1>
+                Je développe des applications
+                <span>et des sites web.</span>
+            </h1>
+
+            <p class="hero-description">
+                Étudiant en développement d'applications à Lomé,
+                je me forme à la création de solutions web.
+                J'apprends en pratiquant et en réalisant des projets
+                qui me permettent de progresser chaque jour.
+            </p>
+
+            <!-- Boutons principaux -->
+            <div class="hero-buttons">
+
+                <a href="projets.html" class="primary-button">
+                    Voir mes réalisations
+                </a>
+
+                <a href="contact.html" class="secondary-button">
+                    Parlons de votre projet
+                </a>
+
+            </div>
+
+            <!-- Réseaux professionnels -->
+            <div class="social-links">
+
+                <a href="https://www.linkedin.com/in/faraj-yaya-a27541450/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    LinkedIn
+                </a>
+
+                <a href="https://github.com/farajyaya8-rgb"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    GitHub
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Photo de profil et stickers des technologies -->
+        <div class="profile-container reveal">
+
+            <!-- Effet lumineux derrière la photo -->
+            <div class="profile-glow"></div>
+
+            <!-- Photo principale -->
+            <img
+                src="images/photo-profil.jpeg"
+                alt="Photo de Yaya Faraj"
+                class="profile-photo"
+            >
+
+            <!-- Cercle décoratif -->
+            <div class="profile-decoration"></div>
+
+            <!-- Stickers des technologies -->
+            <div class="tech-stickers">
+
+                <!-- VS Code -->
+                <span class="tech-sticker sticker-vscode">
+                    <img
+                        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"
+                        alt="Logo VS Code"
+                    >
+                    VS Code
+                </span>
+
+                <!-- HTML5 -->
+                <span class="tech-sticker sticker-html">
+                    <span class="tech-icon">&lt;/&gt;</span>
+                    HTML5
+                </span>
+
+                <!-- CSS3 -->
+                <span class="tech-sticker sticker-css">
+                    <span class="tech-icon">#</span>
+                    CSS3
+                </span>
+
+                <!-- Python -->
+                <span class="tech-sticker sticker-python">
+                    <span class="tech-icon">Py</span>
+                    Python
+                </span>
+
+                <!-- GitHub -->
+                <span class="tech-sticker sticker-github">
+                    <img
+                        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"
+                        alt="Logo GitHub"
+                    >
+                    GitHub
+                </span>
+
+                <!-- JavaScript -->
+                <span class="tech-sticker sticker-js">
+                    <span class="tech-icon">JS</span>
+                    JavaScript
+                </span>
+
+                <!-- MySQL -->
+                <span class="tech-sticker sticker-mysql">
+                    <span class="tech-icon">SQL</span>
+                    MySQL
+                </span>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>© 2026 Yaya Faraj. Tous droits réservés.</p>
+    </footer>
+
+    <!-- JavaScript du portfolio -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>

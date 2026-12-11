@@ -1,0 +1,370 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mes projets | Yaya Faraj</title>
+
+    <!-- Appliquer le thème avant le chargement du CSS pour éviter le flash -->
+    <script>
+        (function () {
+            try {
+                const savedTheme = localStorage.getItem("portfolio-theme");
+                const prefersDark = window.matchMedia &&
+                    window.matchMedia("(prefers-color-scheme: dark)").matches;
+
+                document.documentElement.setAttribute(
+                    "data-theme",
+                    savedTheme === "light" || savedTheme === "dark"
+                        ? savedTheme
+                        : (prefersDark ? "dark" : "light")
+                );
+            } catch (error) {
+                document.documentElement.setAttribute("data-theme", "light");
+            }
+        })();
+    </script>
+
+    <!-- Polices du portfolio -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Style général -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="projects-page">
+
+    <!-- Navigation principale -->
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            YF<span>.</span>
+        </a>
+
+        <nav class="navbar">
+            <a href="index.html">Accueil</a>
+            <a href="apropos.html">À propos</a>
+            <a href="competences.html">Compétences</a>
+            <a href="projets.html" class="active">Projets</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <!-- Bouton pour changer de thème -->
+        <button
+            class="theme-toggle"
+            type="button"
+            aria-label="Activer le mode sombre"
+            aria-pressed="false"
+            title="Activer le mode sombre"
+        >
+            ☾
+        </button>
+
+        <a href="contact.html" class="nav-button">
+            Me contacter
+        </a>
+
+    </header>
+
+    <!-- Décoration de fond -->
+    <div class="projects-background">
+        <div class="light-orb orb-one"></div>
+        <div class="light-orb orb-two"></div>
+        <div class="light-orb orb-three"></div>
+    </div>
+
+    <main class="projects-main">
+
+        <!-- Présentation -->
+        <section class="projects-intro reveal">
+
+            <div class="projects-eyebrow">
+                <span></span>
+                MON TRAVAIL
+            </div>
+
+            <h1>
+                Des projets concrets,
+                <span>des solutions utiles.</span>
+            </h1>
+
+            <p class="projects-description">
+                Voici quelques applications que j'ai développées
+                pour mettre en pratique mes compétences en programmation,
+                en développement web et en gestion de données.
+            </p>
+
+            <!-- Statistiques -->
+            <div class="projects-counter">
+
+                <div>
+                    <strong>04</strong>
+                    <span>Projets présentés</span>
+                </div>
+
+                <div class="counter-line"></div>
+
+                <div>
+                    <strong>03</strong>
+                    <span>Types d'applications</span>
+                </div>
+
+                <div class="counter-line"></div>
+
+                <div>
+                    <strong>Python</strong>
+                    <span>Technologie principale</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Liste des projets -->
+        <section class="projects-list">
+
+            <!-- PROJET 1 : PROESTIMATE -->
+            <article class="project-item reveal">
+
+                <div class="project-number">01</div>
+
+                <div class="project-content">
+
+                    <div class="project-meta">
+                        APPLICATION WEB
+                        <span class="project-dot"></span>
+                        PYTHON
+                    </div>
+
+                    <h2>Pro<span>Estimate</span></h2>
+
+                    <p>
+                        Une application web qui calcule une estimation du poids et du cout a partir des informations saisies. Flask traite les donnees et SQLite les conserve. Le projet met en pratique la creation d'une interface web reliee a une base de donnees.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Flask</span>
+                        <span>SQLite</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+
+                    <a
+                        href="https://github.com/farajyaya8-rgb/ProEstimate"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link"
+                    >
+                        Voir le projet sur GitHub
+                        <span>↗</span>
+                    </a>
+
+                </div>
+
+                <div class="project-visual project-image">
+
+                    <video
+                        class="project-demo-video"
+                        controls
+                        preload="metadata"
+                        poster="images/projets/proestimate.png/proestimate.png"
+                        aria-label="Démonstration vidéo de ProEstimate"
+                    >
+                        <source src="images/projets/proestimate-demo.mp4" type="video/mp4">
+                        Votre navigateur ne peut pas lire cette vidéo.
+                    </video>
+
+                </div>
+
+
+                </div>
+
+            </article>
+
+            <!-- PROJET 2 : GESTION DES ETUDIANTS -->
+            <article class="project-item reveal">
+
+                <div class="project-number">02</div>
+
+                <div class="project-content">
+
+                    <div class="project-meta">
+                        APPLICATION CONSOLE
+                        <span class="project-dot"></span>
+                        PYTHON
+                    </div>
+
+                    <h2>Gestionnaire <span>d'étudiants</span></h2>
+
+                    <p>
+                        Un programme en console pour gerer des fiches etudiants : ajouter un etudiant, consulter la liste, rechercher une fiche, modifier ses informations ou la supprimer. Les donnees sont enregistrees en JSON.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>JSON</span>
+                        <span>Console</span>
+                    </div>
+
+                    <a
+                        href="https://github.com/farajyaya8-rgb/gestion-etudiants"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link"
+                    >
+                        Voir le projet sur GitHub
+                        <span>↗</span>
+                    </a>
+
+                </div>
+
+                <div class="project-visual project-image">
+
+                    <img
+                        src="images/projets/gestionnaire-d'etudiant.png/gestionnaire-d'etudiant.png"
+                        alt="Interface graphique du gestionnaire d'étudiants"
+                    >
+
+                </div>
+
+
+                </div>
+
+            </article>
+
+            <!-- PROJET 3 : GESTION DES DEPENSES -->
+            <article class="project-item reveal">
+
+                <div class="project-number">03</div>
+
+                <div class="project-content">
+
+                    <div class="project-meta">
+                        APPLICATION CONSOLE
+                        <span class="project-dot"></span>
+                        PYTHON
+                    </div>
+
+                    <h2>Gestionnaire de <span>dépenses</span></h2>
+
+                    <p>
+                        Une application en console pour enregistrer et consulter des depenses, suivre les operations et conserver les donnees. Elle permet de s'exercer a organiser des informations et a les retrouver lors d'une prochaine utilisation.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>JSON</span>
+                        <span>Console</span>
+                    </div>
+
+                    <a
+                        href="https://github.com/farajyaya8-rgb/gestionnaire-depenses"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link"
+                    >
+                        Voir le projet sur GitHub
+                        <span>↗</span>
+                    </a>
+
+                </div>
+
+                <div class="project-visual project-image">
+
+                    <img
+                        src="images/projets/gestion-de-depense.png/gestionnaire-de-depense.png"
+                        alt="Interface graphique du gestionnaire de dépenses"
+                    >
+
+                </div>
+
+
+            
+
+            </article>
+
+            <!-- PROJET 4 : GESTION DES ETUDIANTS GUI -->
+            <article class="project-item reveal">
+
+                <div class="project-number">04</div>
+
+                <div class="project-content">
+
+                    <div class="project-meta">
+                        APPLICATION DE BUREAU
+                        <span class="project-dot"></span>
+                        PYTHON
+                    </div>
+
+                    <h2>Gestion des étudiants <span>GUI</span></h2>
+
+                    <p>
+                        Une application de bureau qui permet de gerer des informations d'etudiants depuis une interface graphique. Elle associe Python et CustomTkinter pour l'interface, et SQLite pour stocker les donnees.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>CustomTkinter</span>
+                        <span>SQLite</span>
+                    </div>
+
+                    <a
+                        href="https://github.com/farajyaya8-rgb/gestion-etudiants-gui"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link"
+                    >
+                        Voir le projet sur GitHub
+                        <span>↗</span>
+                    </a>
+
+                </div>
+
+                <div class="project-visual project-image">
+
+                    <img
+                        src="images/projets/gestion-etudiants-gui.png/gestion-etudiants-gui.png"
+                        alt="Interface graphique du gestionnaire d'étudiants"
+                    >
+
+                </div>
+
+            </article>
+
+        </section>
+
+        <!-- Conclusion -->
+        <section class="projects-outro reveal">
+
+            <p>ET SI NOUS TRAVAILLIONS ENSEMBLE ?</p>
+
+            <h2>
+                Un projet à développer ?
+                <span>Discutons-en.</span>
+            </h2>
+
+            <a href="contact.html" class="projects-contact">
+                Me contacter
+                <span>→</span>
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="footer">
+        © 2026 Yaya Faraj. Tous droits réservés.
+    </footer>
+
+    <!-- JavaScript du portfolio -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>

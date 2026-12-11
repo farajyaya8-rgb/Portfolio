@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>À propos | Yaya Faraj</title>
+
+    <!-- Appliquer le thème avant le chargement du CSS pour éviter le flash -->
+    <script>
+        (function () {
+            try {
+                const savedTheme = localStorage.getItem("portfolio-theme");
+                const prefersDark = window.matchMedia &&
+                    window.matchMedia("(prefers-color-scheme: dark)").matches;
+
+                document.documentElement.setAttribute(
+                    "data-theme",
+                    savedTheme === "light" || savedTheme === "dark"
+                        ? savedTheme
+                        : (prefersDark ? "dark" : "light")
+                );
+            } catch (error) {
+                document.documentElement.setAttribute("data-theme", "light");
+            }
+        })();
+    </script>
+
+    <!-- Feuille de style principale -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Polices du portfolio -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            Yaya <span>Faraj.</span>
+        </a>
+
+        <nav class="navbar">
+            <a href="index.html">Accueil</a>
+            <a href="apropos.html" class="active">À propos</a>
+            <a href="competences.html">Compétences</a>
+            <a href="projets.html">Projets</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <!-- Bouton pour changer de thème -->
+        <button
+            class="theme-toggle"
+            type="button"
+            aria-label="Activer le mode sombre"
+            aria-pressed="false"
+            title="Activer le mode sombre"
+        >
+            ☾
+        </button>
+
+        <a href="contact.html" class="nav-button">Me contacter</a>
+
+    </header>
+
+    <!-- Contenu principal -->
+    <main class="page-content about-page">
+
+        <p class="page-label reveal">QUI SUIS-JE ?</p>
+
+        <h1 class="reveal">À propos de <span>moi.</span></h1>
+
+        <!-- Présentation -->
+        <section class="about-intro">
+
+            <div class="about-text reveal">
+
+                <h2>Bonjour, moi c'est Yaya.</h2>
+
+                <p>
+                    Je suis étudiant en deuxième année de licence en
+                    développement d'applications à Formatec, à Lomé.
+                </p>
+
+                <p>
+                    Je m'intéresse particulièrement au développement web
+                    et à la programmation. J'aime apprendre de nouvelles
+                    choses, essayer des idées et les transformer en petits
+                    projets concrets.
+                </p>
+
+                <p>
+                    Je suis encore en formation et je cherche constamment
+                    à améliorer ma façon de travailler et mes compétences.
+                </p>
+
+            </div>
+
+            <div class="about-image reveal">
+                <img
+                    src="images/photo-profil.jpeg"
+                    alt="Portrait de Yaya Faraj"
+                >
+            </div>
+
+        </section>
+
+        <!-- Parcours -->
+        <section class="about-journey reveal">
+
+            <h2>Mon parcours</h2>
+
+            <p>
+                Mon parcours dans l'informatique se construit progressivement.
+                À travers ma formation et mes projets personnels, je développe
+                mes connaissances en programmation, en création de sites web
+                et en conception d'applications.
+            </p>
+
+        </section>
+
+        <!-- Objectifs -->
+        <section class="about-goals reveal">
+
+            <h2>Pour la suite</h2>
+
+            <p>
+                Mon objectif est de terminer ma formation avec de bonnes bases,
+                acquérir de l'expérience sur des projets réels et évoluer
+                professionnellement dans le développement informatique.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>© 2026 Yaya Faraj. Tous droits réservés.</p>
+    </footer>
+
+    <!-- JavaScript du portfolio -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,474 @@
+
+/* =========================================
+   PAGE PROJETS - YAYA FARAJ
+========================================= */
+
+/* Structure générale */
+.projects-section {
+    width: min(1100px, calc(100% - 40px));
+    margin: 0 auto;
+    padding: 85px 0 60px;
+}
+
+/* En-tête */
+.project-header {
+    width: 100%;
+    min-height: 75px;
+    padding: 0 max(calc((100% - 1100px) / 2), 25px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background: rgba(9, 11, 20, 0.94);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.project-logo {
+    color: #ffffff;
+    font-size: 27px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.project-logo span {
+    color: #3987ff;
+}
+
+.project-nav {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+}
+
+.project-nav a {
+    color: #a9afc3;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.25s ease;
+}
+
+.project-nav a:hover,
+.project-nav a.active {
+    color: #3987ff;
+}
+
+/* Introduction */
+.projects-intro {
+    max-width: 760px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.section-label {
+    display: inline-block;
+    color: #3987ff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.projects-intro h1 {
+    color: #ffffff;
+    font-size: clamp(38px, 6vw, 58px);
+    margin: 0 0 18px;
+    font-weight: 800;
+}
+
+.projects-intro h1 span {
+    color: #3987ff;
+}
+
+.projects-intro p {
+    color: #a9afc3;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0 auto;
+}
+
+/* Statistiques */
+.projects-stats {
+    max-width: 760px;
+    margin: 0 auto 65px;
+    padding: 25px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.025);
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.stat-item strong {
+    color: #ffffff;
+    font-size: 25px;
+}
+
+.stat-item span {
+    color: #929bb2;
+    font-size: 13px;
+}
+
+/* Liste des projets */
+.projects-list {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+/* Carte de projet */
+.project-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 38px;
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(57, 135, 255, 0.45);
+}
+
+/* Images réelles */
+.project-image {
+    width: 100%;
+    height: 290px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #111522;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 14px;
+}
+
+.project-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.35s ease;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.025);
+}
+
+/* Aperçus des applications console */
+.project-visual {
+    width: 100%;
+    min-height: 290px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #101c32, #111522);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.visual-purple {
+    background: linear-gradient(135deg, #211537, #111522);
+}
+
+/* Fenêtre terminal */
+.terminal-window {
+    width: 100%;
+    max-width: 430px;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #090d16;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.terminal-bar {
+    min-height: 35px;
+    padding: 0 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: #1a2030;
+}
+
+.terminal-bar > span {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #ff625a;
+}
+
+.terminal-bar > span:nth-child(2) {
+    background: #ffc04b;
+}
+
+.terminal-bar > span:nth-child(3) {
+    background: #35c96b;
+}
+
+.terminal-bar small {
+    margin-left: 8px;
+    color: #a9afc3;
+    font-size: 10px;
+}
+
+.terminal-content {
+    padding: 18px;
+    color: #d4d9e6;
+    font-family: Consolas, monospace;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.terminal-content p {
+    margin: 4px 0;
+}
+
+.terminal-command {
+    color: #8c98ad;
+    margin-bottom: 14px !important;
+}
+
+.terminal-title {
+    color: #4e9cff;
+    font-weight: bold;
+    margin-bottom: 12px !important;
+}
+
+.visual-purple .terminal-title {
+    color: #bd8cff;
+}
+
+.terminal-result {
+    color: #5fe0a0;
+    margin-top: 12px !important;
+}
+
+/* Informations du projet */
+.project-content {
+    padding: 10px 5px;
+}
+
+.project-topline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 17px;
+}
+
+.project-number {
+    color: #3987ff;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.project-type {
+    padding: 7px 12px;
+    border-radius: 30px;
+    color: #aab9d3;
+    background: rgba(57, 135, 255, 0.1);
+    font-size: 11px;
+}
+
+.project-content h2 {
+    color: #ffffff;
+    font-size: 25px;
+    margin: 0 0 15px;
+}
+
+.project-content p {
+    color: #a9afc3;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0 0 20px;
+}
+
+/* Technologies */
+.project-technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 23px;
+}
+
+.project-technologies span {
+    padding: 7px 11px;
+    border-radius: 6px;
+    color: #c5d6f4;
+    background: rgba(57, 135, 255, 0.1);
+    font-size: 11px;
+}
+
+/* Lien GitHub */
+.project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.25s ease;
+}
+
+.project-link:hover {
+    color: #3987ff;
+}
+
+.project-link i {
+    font-size: 17px;
+}
+
+/* Section contact */
+.projects-outro {
+    max-width: 700px;
+    margin: 85px auto 30px;
+    padding: 45px 25px;
+    text-align: center;
+    border-radius: 18px;
+    background: linear-gradient(
+        135deg,
+        rgba(40, 123, 255, 0.12),
+        rgba(155, 92, 255, 0.08)
+    );
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.projects-outro h2 {
+    color: #ffffff;
+    font-size: 27px;
+    margin: 0 0 12px;
+}
+
+.projects-outro p {
+    color: #a9afc3;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.contact-project-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 22px;
+    color: #ffffff;
+    background: #287bff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.contact-project-button:hover {
+    background: #1768e8;
+    transform: translateY(-2px);
+}
+
+/* Pied de page */
+.project-footer {
+    padding: 25px 15px;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.project-footer p {
+    color: #858da2;
+    font-size: 12px;
+    margin: 0;
+}
+
+/* Tablettes */
+@media (max-width: 850px) {
+    .project-card {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .project-image,
+    .project-visual {
+        height: 270px;
+        min-height: 270px;
+    }
+
+    .project-content {
+        padding: 5px;
+    }
+}
+
+/* Téléphones */
+@media (max-width: 600px) {
+    .project-header {
+        padding: 18px 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .project-nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+
+    .project-nav a {
+        font-size: 12px;
+    }
+
+    .projects-section {
+        width: calc(100% - 28px);
+        padding-top: 55px;
+    }
+
+    .projects-intro p {
+        font-size: 14px;
+    }
+
+    .projects-stats {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        margin-bottom: 40px;
+    }
+
+    .project-card {
+        padding: 15px;
+    }
+
+    .project-image,
+    .project-visual {
+        height: 220px;
+        min-height: 220px;
+    }
+
+    .project-visual {
+        padding: 12px;
+    }
+
+    .terminal-content {
+        padding: 12px;
+        font-size: 10px;
+    }
+
+    .project-content h2 {
+        font-size: 22px;
+    }
+
+    .projects-outro {
+        margin-top: 55px;
+        padding: 35px 18px;
+    }
+}

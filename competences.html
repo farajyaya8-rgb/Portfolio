@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Compétences | Yaya Faraj</title>
+
+    <!-- Appliquer le thème avant le chargement du CSS pour éviter le flash -->
+    <script>
+        (function () {
+            try {
+                const savedTheme = localStorage.getItem("portfolio-theme");
+                const prefersDark = window.matchMedia &&
+                    window.matchMedia("(prefers-color-scheme: dark)").matches;
+
+                document.documentElement.setAttribute(
+                    "data-theme",
+                    savedTheme === "light" || savedTheme === "dark"
+                        ? savedTheme
+                        : (prefersDark ? "dark" : "light")
+                );
+            } catch (error) {
+                document.documentElement.setAttribute("data-theme", "light");
+            }
+        })();
+    </script>
+
+    <!-- Feuille de style principale -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Polices -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            Yaya <span>Faraj.</span>
+        </a>
+
+        <nav class="navbar">
+            <a href="index.html">Accueil</a>
+            <a href="apropos.html">À propos</a>
+            <a href="competences.html" class="active">Compétences</a>
+            <a href="projets.html">Projets</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <!-- Bouton pour changer de thème -->
+        <button
+            class="theme-toggle"
+            type="button"
+            aria-label="Activer le mode sombre"
+            aria-pressed="false"
+            title="Activer le mode sombre"
+        >
+            ☾
+        </button>
+
+        <a href="contact.html" class="nav-button">Me contacter</a>
+
+    </header>
+
+    <!-- Contenu principal -->
+    <main class="page-content skills-page">
+
+        <p class="page-label reveal">MES CONNAISSANCES TECHNIQUES</p>
+
+        <h1 class="reveal">Ce que j'<span>utilise.</span></h1>
+
+        <p class="skills-intro reveal">
+            Voici les technologies et les outils que j'utilise
+            dans ma formation et mes projets personnels.
+            Je continue à les pratiquer pour progresser.
+        </p>
+
+        <!-- Développement web -->
+        <section class="skill-category reveal">
+
+            <div class="skill-heading">
+                <span class="skill-number">01</span>
+                <h2>Développement web</h2>
+            </div>
+
+            <div class="skill-list">
+
+                <div class="skill-item">
+                    <h3>HTML</h3>
+                    <p>Structurer les pages et organiser le contenu d'un site web.</p>
+                </div>
+
+                <div class="skill-item">
+                    <h3>CSS</h3>
+                    <p>Mettre en forme les pages, travailler les couleurs et les mises en page.</p>
+                </div>
+
+                <div class="skill-item">
+                    <h3>JavaScript</h3>
+                    <p>Ajouter des interactions et rendre les pages plus dynamiques.</p>
+                </div>
+
+                <div class="skill-item">
+                    <h3>PHP</h3>
+                    <p>Découvrir et pratiquer le développement côté serveur.</p>
+                </div>
+
+                <div class="skill-item">
+                    <h3>React</h3>
+                    <p>Apprendre à construire des interfaces à partir de composants.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Programmation -->
+        <section class="skill-category reveal">
+
+            <div class="skill-heading">
+                <span class="skill-number">02</span>
+                <h2>Programmation</h2>
+            </div>
+
+            <div class="skill-list">
+
+                <div class="skill-item">
+                    <h3>Python</h3>
+                    <p>Créer des programmes et de petites applications.</p>
+                </div>
+
+                <div class="skill-item">
+                    <h3>Langage C</h3>
+                    <p>Apprendre les bases de la programmation et la résolution de problèmes.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Bases de données -->
+        <section class="skill-category reveal">
+
+            <div class="skill-heading">
+                <span class="skill-number">03</span>
+                <h2>Bases de données</h2>
+            </div>
+
+            <div class="skill-list">
+
+                <div class="skill-item">
+                    <h3>MySQL</h3>
+                    <p>Apprendre à organiser, gérer et interroger des données.</p>
+                </div>
+
+                <div class="skill-item">
+                    <h3>SQLite</h3>
+                    <p>Utiliser une base de données légère dans des applications.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Outils de travail -->
+        <section class="skill-category reveal">
+
+            <div class="skill-heading">
+                <span class="skill-number">04</span>
+                <h2>Outils de travail</h2>
+            </div>
+
+            <div class="skill-list">
+
+                <div class="skill-item">
+                    <h3>Git</h3>
+                    <p>Suivre les modifications apportées à un projet.</p>
+                </div>
+
+                <div class="skill-item">
+                    <h3>GitHub</h3>
+                    <p>Héberger mes projets et gérer leur code source.</p>
+                </div>
+
+                <div class="skill-item">
+                    <h3>VS Code</h3>
+                    <p>Écrire, organiser et modifier mon code.</p>
+                </div>
+
+                <div class="skill-item">
+                    <h3>PyCharm</h3>
+                    <p>Écrire, exécuter et déboguer mes programmes Python.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Conclusion -->
+        <p class="skills-note reveal">
+            Je continue à développer ces compétences à travers
+            ma formation et mes réalisations personnelles.
+        </p>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>© 2026 Yaya Faraj. Tous droits réservés.</p>
+    </footer>
+
+    <!-- JavaScript du portfolio -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>
